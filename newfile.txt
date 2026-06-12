@@ -1,0 +1,16 @@
+Answer the following before running any commands:
+
+What permissions do you think a newly created file will have? 
+A newly created file will have rw-r--r-- permissions
+
+What permissions do you think a newly created directory will have?
+A newly created directory will have drwxr-xr-x permissions
+
+Why do you think they are different?
+The file and directory are different between a directory requires execute(x) permission to be listed or for traversing without the execute permission we can not cd into it whereas files do not execute by default.
+
+
+What do you think will change when using chmod?
+
+What do you think will change when using chown?
+What do you think will change when using chgrp?
